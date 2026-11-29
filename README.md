@@ -4,9 +4,13 @@
 
 在线访问：https://richelsky.github.io/chuan-dian-zang-qing/chuan-dian-zang-qing.html
 
+交互地图（可缩放拖动）：https://richelsky.github.io/chuan-dian-zang-qing/map.html
+
 - `chuan-dian-zang-qing.html` 页面本体，10 张 SVG 地图 + 10 段 GPX 全部内嵌，零外链，7.1 MB
+- `map.html` 交互地图，0.5 MB。Leaflet 内联，五套底图可切（天地图影像/天地图矢量/星图地球/
+  高德卫星/高德路网），轨迹按当前底图自动做 WGS84↔GCJ-02 纠偏，右下角不带 Leaflet 标志
 - 九张轨迹图铺的是天地图卫星影像（含中文注记，WGS84 原坐标无需纠偏），页头可一键关掉只看线条
-- 零外部依赖，单文件可直接离线打开，断网也能看
+- 零外部依赖，单文件可直接离线打开，断网也能看（交互地图的底图瓦片需联网）
 - 页面里每段轨迹都能单独下载 GPX，拖进奥维互动地图、两步路、Gaia 直接用
 
 八段：A 宜昌→溪洛渡 · B 川南 · C 滇西北 · D 藏东（丙察察—察隅—墨脱—林芝）·
